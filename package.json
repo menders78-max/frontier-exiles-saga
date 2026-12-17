@@ -1,0 +1,21 @@
+{
+  "name": "frontier-exiles-saga",
+  "version": "0.2.0",
+  "description": "Frontier – Exiles & Saga · Visual Edition 0.2 Online Demo",
+  "scripts": {
+    "test": "node tests/check.mjs",
+    "build": "node build.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.91.0",
+    "playwright": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
